@@ -1,4 +1,4 @@
-﻿# CampusExpenseTrack
+# CampusExpenseTrack
 
 **Developer:** Rajib Shrestha (Student ID: 2025621102)  
 **Course:** Mobile App Application [C] (JEIU)  
