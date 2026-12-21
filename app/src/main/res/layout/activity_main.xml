@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FAFDFB" android:padding="18dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="#065F46" app:cardCornerRadius="20dp" app:cardElevation="3dp">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+          <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="CampusExpenseTrack" android:textColor="#ECFDF5" android:textSize="20sp" android:textStyle="bold" />
+          <Button android:id="@+id/btnEditBudget" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content" android:layout_height="36dp" android:text="Settings" android:textSize="11sp" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvStudentName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Rajib Shrestha" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvStudentId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ID: 2025621102  •  Room SQLite Active" android:textColor="#A7F3D0" android:textSize="12sp" />
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" app:cardBackgroundColor="#FFFBEB" app:cardCornerRadius="18dp" app:cardElevation="2dp" app:strokeColor="#FDE68A" app:strokeWidth="1dp">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AVAILABLE MONTHLY ALLOWANCE" android:textColor="#B45309" android:textSize="11sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvRemainingTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="$500.00" android:textColor="#78350F" android:textSize="34sp" android:textStyle="bold" />
+        <ProgressBar android:id="@+id/pbBudget" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="12dp" android:layout_marginTop="10dp" android:max="100" android:progress="0" android:progressTint="#D97706" android:progressBackgroundTint="#FDE68A" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal" android:weightSum="2">
+          <TextView android:id="@+id/tvBudgetTotal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Limit: $500" android:textColor="#92400E" android:textSize="13sp" android:textStyle="bold" />
+          <TextView android:id="@+id/tvSpentTotal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="end" android:text="Used: $0.00 (0%)" android:textColor="#DC2626" android:textSize="13sp" android:textStyle="bold" />
+        </LinearLayout>
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="horizontal" android:weightSum="2">
+      <Button android:id="@+id/btnAddExpense" android:layout_width="0dp" android:layout_height="56dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:backgroundTint="#D97706" android:text="+ Log Expense" android:textColor="#FFFFFF" android:textSize="15sp" app:cornerRadius="16dp" />
+      <Button android:id="@+id/btnViewHistory" android:layout_width="0dp" android:layout_height="56dp" android:layout_marginStart="6dp" android:layout_weight="1" android:backgroundTint="#065F46" android:text="Ledger History" android:textColor="#FFFFFF" android:textSize="15sp" app:cornerRadius="16dp" />
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="16dp" app:cardElevation="2dp">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Category Spending Breakdown" android:textColor="#065F46" android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvRecentPreview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="No expenses logged yet." android:textColor="#374151" android:textSize="13.5sp" />
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <Button android:id="@+id/btnLoadDemo" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="14dp" android:text="Populate Demo Transactions" android:textColor="#065F46" android:textSize="13sp" app:cornerRadius="14dp" />
+  </LinearLayout>
+</ScrollView>

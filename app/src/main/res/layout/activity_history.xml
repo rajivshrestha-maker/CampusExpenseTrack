@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FAFDFB" android:orientation="vertical" android:padding="16dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+    <Button android:id="@+id/btnBackHistory" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="← Home" android:textColor="#065F46" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Transaction Ledger" android:textColor="#065F46" android:textSize="22sp" android:textStyle="bold" />
+  </LinearLayout>
+  <EditText android:id="@+id/etSearchExpense" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="6dp" android:background="#FFFFFF" android:hint="Filter by item name..." android:padding="12dp" android:textSize="14sp" />
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal" android:weightSum="4">
+    <Button android:id="@+id/btnCatAll" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:paddingLeft="2dp" android:paddingRight="2dp" android:text="All" android:textSize="11sp" />
+    <Button android:id="@+id/btnCatFood" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:paddingLeft="2dp" android:paddingRight="2dp" android:text="Food" android:textSize="11sp" />
+    <Button android:id="@+id/btnCatTransport" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:paddingLeft="2dp" android:paddingRight="2dp" android:text="Transit" android:textSize="11sp" />
+    <Button android:id="@+id/btnCatEdu" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:paddingLeft="2dp" android:paddingRight="2dp" android:text="Books" android:textSize="11sp" />
+  </LinearLayout>
+  <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvExpenses" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="8dp" android:layout_weight="1" />
+</LinearLayout>
